@@ -77,6 +77,34 @@ th:nth-child(5) {
   width: 15%;
 }
 
+.col-security {
+  text-align: center;
+  white-space: nowrap;
+}
+
+.security-legend {
+  margin: 0 0 1em;
+  text-align: center;
+}
+
+.security-legend h2 {
+  display: inline;
+  font-size: 100%;
+  margin: 0 0.5em 0 0;
+}
+
+.security-legend ul {
+  display: inline;
+  margin: 0;
+  padding: 0;
+}
+
+.security-legend li {
+  display: inline;
+  list-style: none;
+  margin: 0 0.75em;
+}
+
 a {
   color: #0e3a73;
 }
